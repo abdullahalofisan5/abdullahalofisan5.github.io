@@ -56,9 +56,9 @@ h1{font-size:clamp(40px,6.2vw,68px);line-height:1.02;margin:16px 0 0;font-weight
 .link.solid:hover{background:#fff}
 
 /* Ramthan globe, fixed behind the content */
-.globe{position:fixed;left:50%;top:50%;width:max(1100px,95vw);aspect-ratio:1040/688;transform:translate(-31.7%,-56.7%);background:url("images/globe.jpg") center/cover no-repeat;opacity:.22;filter:blur(1.5px) brightness(.75);z-index:-1;pointer-events:none;
-  -webkit-mask-image:radial-gradient(ellipse 60% 60% at 32% 57%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 60% 60% at 32% 57%,#000 40%,transparent 100%)}
-@media (max-width:760px){.globe{width:220vw;opacity:.18}}
+.globe{position:fixed;left:64%;top:48%;width:max(1100px,95vw);aspect-ratio:1040/688;transform:translate(-31.7%,-56.7%);background:url("images/globe.jpg") center/cover no-repeat;opacity:.7;z-index:-1;pointer-events:none;
+  -webkit-mask-image:radial-gradient(ellipse 75% 75% at 32% 57%,#000 55%,transparent 100%),linear-gradient(to right,transparent,#000 22%);-webkit-mask-composite:source-in;mask-image:radial-gradient(ellipse 75% 75% at 32% 57%,#000 55%,transparent 100%),linear-gradient(to right,transparent,#000 22%);mask-composite:intersect}
+@media (max-width:760px){.globe{width:220vw;opacity:.5}}
 
 /* highlights: the strongest results, right under the name */
 .highlights{margin:56px 0 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -125,6 +125,14 @@ h2{font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:0;font-weight:600;le
 /* contact */
 .contact{padding:96px 0 88px}
 .contact p{color:var(--soft);max-width:56ch;margin:0}
+
+/* readable content over the globe: frosted dark panels */
+section > .wrap{background:rgba(5,7,6,.80);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:36px 36px 40px}
+.hero .top > div{max-width:560px;background:rgba(5,7,6,.74);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:32px 34px 34px}
+.hero h1,.hero .intro,.hero .eyebrow{text-shadow:0 2px 18px rgba(0,0,0,.95),0 0 2px rgba(0,0,0,.9)}
+.hero .hl-wrap{background:rgba(5,7,6,.80);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:4px 28px 18px;margin-top:56px}
+.hero .hl-wrap .highlights{margin:0;border-top:0}
+@media (max-width:600px){section > .wrap{padding:24px 18px 28px;border-radius:10px;margin:0 10px}}
 footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted);font-size:13.5px}
 </style>
 </head>
@@ -157,7 +165,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted);f
         </div>
       </div>
     </div>
-    <div class="wrap">
+    <div class="wrap hl-wrap">
       <div class="highlights">
         <div class="hl"><span class="k">Award of Excellence</span><b>Tuwaiq Academy</b><span>For the OT Wazuh &amp; SOAR project</span></div>
         <div class="hl"><span class="k">1st place</span><b>Cyber Kill Chain Competition</b><span>Tuwaiq bootcamp</span></div>
