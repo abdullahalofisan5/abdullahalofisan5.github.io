@@ -56,9 +56,9 @@ h1{font-size:clamp(40px,6.2vw,68px);line-height:1.02;margin:16px 0 0;font-weight
 .link.solid:hover{background:#fff}
 
 /* Ramthan globe, fixed behind the content */
-.globe{position:fixed;left:0;bottom:0;width:min(1040px,78vw);aspect-ratio:1040/688;background:url("images/globe.jpg") left bottom/cover no-repeat;opacity:.34;z-index:-1;pointer-events:none;filter:brightness(.8);
-  -webkit-mask-image:linear-gradient(to top,#000 55%,transparent),linear-gradient(to right,#000 70%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to top,#000 55%,transparent),linear-gradient(to right,#000 70%,transparent);mask-composite:intersect}
-@media (max-width:760px){.globe{width:120vw;opacity:.25}}
+.globe{position:fixed;left:50%;top:50%;width:max(1100px,95vw);aspect-ratio:1040/688;transform:translate(-31.7%,-56.7%);background:url("images/globe.jpg") center/cover no-repeat;opacity:.22;filter:blur(1.5px) brightness(.75);z-index:-1;pointer-events:none;
+  -webkit-mask-image:radial-gradient(ellipse 60% 60% at 32% 57%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 60% 60% at 32% 57%,#000 40%,transparent 100%)}
+@media (max-width:760px){.globe{width:220vw;opacity:.18}}
 
 /* highlights: the strongest results, right under the name */
 .highlights{margin:56px 0 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
