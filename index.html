@@ -328,7 +328,7 @@ function podium(){
 function collection(){
  return [
  ['cohort',t('الأول على الدفعة الثالثة','First in my cohort'),t('بطاقة التتويج','Cohort honors'),t('تخرّجت الأول على الدفعة الثالثة في معسكر الجرائم السيبرانية والتحقيق الجنائي الرقمي المتقدم بأكاديمية طويق.','I ranked first in the third cohort of Tuwaiq Academy’s Advanced Cybercrime and Digital Forensics Bootcamp.')],
- ['ot',t('ابتكار أمن التقنيات التشغيلية','OT security innovation'),t('درع الابتكار','Innovation Award'),t('كرّمتني أكاديمية طويق على ربط Wazuh بمنظومة SOAR للاستجابة الآلية في أمن التقنيات التشغيلية.','Tuwaiq Academy recognized my integration of Wazuh and SOAR for automated response in operational technology security.')],
+ ['ot',t('ابتكار أمن التقنيات التشغيلية','OT security innovation'),t('درع الابتكار','Innovation Award'),t('بنيت بيئة Wazuh من الصفر وربطتها بمنظومة SOAR لأتمتة الاستجابة في بيئات التشغيل. حصلت على درع الابتكار من أكاديمية طويق عن هذا المشروع.','I built the Wazuh environment from scratch and integrated it with SOAR to automate incident response in OT. This project earned Tuwaiq Academy’s Innovation Award.')],
  ['ctf',t('التحقيق الجنائي للشبكات','Network forensics'),t('بطل تحدي CTF','CTF champion'),t('حققت المركز الأول في تحدي تحليل حركة الشبكة ضمن معسكر أكاديمية طويق.','I placed first in Tuwaiq Academy’s Network Forensics CTF.')],
  ['team',t('فريق التحقيق الميداني','Field investigation team'),t('المركز الأول','First place'),t('قدت فريق مسرح الجريمة في مسابقة التحقيق الميداني بأكاديمية طويق، وحققنا معًا المركز الأول.','I led the crime scene team at Tuwaiq Academy. Together we took first place in the field investigation competition.')],
  ['lead',t('ميدالية القيادة','Leadership medal'),t('التحقيق الميداني','Field investigation'),t('ميدالية قائد فريق التحقيق الرقمي التي تسلّمتها مع فريقي بعد الفوز في مسابقة التحقيق الميداني.','My Lead Digital Forensic Investigator medal from our team’s first-place finish in the field investigation competition.')],
@@ -552,8 +552,8 @@ function drawResponse(){
  root.insertAdjacentHTML('beforeend',`<div class="flowBox otFlow">
  <article>
  <span class="note projectMeta">${l('أمن التقنيات التشغيلية','Operational technology security')}</span>
- <h3>${l('من التنبيه إلى العزل عبر تيليجرام','From alert to isolation in Telegram')}</h3>
- <p>${l('ربطت Wazuh ببوت تيليجرام عبر SOAR. يصلني التنبيه الحرج مع تحليل الذكاء الاصطناعي، فأرسل أمر العزل فورًا أو ألغيه إذا تأكّدت أن الوضع آمن.','I linked Wazuh to Telegram through SOAR. I can review critical alerts with AI analysis, order isolation or cancel it after checking the system is safe.')}</p>
+ <h3>${l('بنيت بيئة Wazuh من الصفر','I built my Wazuh environment from scratch')}</h3>
+ <p>${l('ربطت البيئة ببوت تيليجرام عبر SOAR. أراجع التنبيه الحرج وتحليل الذكاء الاصطناعي في المحادثة نفسها، ثم أرسل أمر العزل أو ألغيه إذا تأكّدت أن الوضع آمن.','I connected it to a Telegram bot through SOAR. In the same chat, I review critical alerts and AI analysis, then trigger isolation or cancel it if I confirm the system is safe.')}</p>
  <p>${l('يبدأ العزل التلقائي بعد 60 ثانية دون تدخّل','After 60 seconds without a decision, isolation starts automatically')} <bdi>(Kill Switch)</bdi>.</p>
  <a class="otAward" href="#awards">${firstPlace()}${l('درع الابتكار من أكاديمية طويق','Tuwaiq Academy Innovation Award')}${icon('arrow')}</a>
  </article>
